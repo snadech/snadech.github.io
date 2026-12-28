@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNADECH صنادش — Fast Food</title>
+  <meta name="description" content="Sandwichs grillés au poulet, kebda, merguez ou mix, omelettes et plats. Composez votre sandwich Snadech et commandez directement via WhatsApp." />
+  <link rel="canonical" href="https://renilo.de/snadech/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Snadech" />
+  <meta property="og:url" content="https://renilo.de/snadech/" />
+  <meta property="og:title" content="Snadech — Sandwichs grillés &amp; Fast Food" />
+  <meta property="og:description" content="Sandwichs grillés au poulet, kebda, merguez ou mix, omelettes et plats. Composez votre sandwich Snadech et commandez directement via WhatsApp." />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="ar_DZ" />
+  <meta property="og:image" content="https://renilo.de/snadech/assets/banners/logo.jpeg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="543" />
+  <meta property="og:image:alt" content="Logo Snadech sur fond rouge" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Snadech — Sandwichs grillés &amp; Fast Food" />
+  <meta name="twitter:description" content="Sandwichs grillés au poulet, kebda, merguez ou mix, omelettes et plats. Composez votre sandwich Snadech et commandez directement via WhatsApp." />
+  <meta name="twitter:image" content="https://renilo.de/snadech/assets/banners/logo.jpeg" />
+  <meta name="twitter:image:alt" content="Logo Snadech sur fond rouge" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+  <div class="site-loader" id="site-loader" role="status" aria-label="Chargement de Snadech">
+    <img src="assets/logo-borderless.png" alt="" />
+  </div>
+
+  <canvas id="webgl-canvas"></canvas>
+  <div class="grain"></div>
+
+  <!-- Header -->
+  <header>
+    <a href="#hero" class="brand">
+      <img src="assets/logo-borderless.png" alt="Snadech Logo" class="logo-img" id="header-logo-img"
+           onerror="this.style.display='none'; document.getElementById('header-logo-fallback').style.display='flex';" />
+      <div class="brand-badge" id="header-logo-fallback" style="display:none;">صنادش</div>
+      <div class="brand-text">
+        <!--
+        <strong>SNADECH</strong>
+         
+        -->
+        <!--  -->
+        <span data-i18n="brandSub">Snadech</span>
+     
+      </div>
+    </a>
+
+    <nav>
+      <a href="#hero" data-i18n="navHome">Accueil</a>
+      <a href="#galerie" data-i18n="navPhotos">Photos</a>
+      <a href="#configurator" data-i18n="navBuild">Composer</a>
+      <a href="#menu" data-i18n="navMenu">La Carte</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" aria-label="Language switch">
+        <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">AR</button>
+      </div>
+
+      <button class="btn-pill btn-primary" id="open-cart-btn">
+        <span data-i18n="cartBtn">Panier</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-rotator" id="banner-rotator" aria-label="Bannière Snadech" aria-live="off">
+      <div class="banner-rotator-track">
+        <div class="banner-frame banner-frame-white is-active">
+          <img src="assets/banners/banner1.jpeg" alt="Logo Snadech sur fond blanc" fetchpriority="high" />
+        </div>
+        <div class="banner-frame banner-frame-yellow" aria-hidden="true">
+          <img src="assets/banners/banner3.jpeg" alt="Logo Snadech sur fond jaune" loading="lazy" />
+        </div>
+        <div class="banner-frame banner-frame-red" aria-hidden="true">
+          <img src="assets/banners/banner4.jpeg" alt="Logo Snadech sur fond rouge" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero -->
+    <section id="hero">
+      <div>
+        <div class="arabic-slogan" data-i18n="heroSlogan">🔥 صنادش بنّة خرافية وقرمشة خيالية</div>
+        <h1>
+          <span data-i18n="heroTitle1">CROUSTILLANCE</span><br>
+          <span class="accent" data-i18n="heroTitle2">UNIQUE & FONDANTE.</span>
+        </h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Des sandwichs savoureux grillés à la perfection, découpés en 4 quarts dorés aux graines de sésame et nigelle, garnis de frites croustillantes et d'un fromage fondant irrésistible.
+        </p>
+        <div class="hero-cta">
+          <a href="#configurator" class="btn-pill btn-primary" data-i18n="heroCta1">Composer mon Sandwich →</a>
+          <a href="#menu" class="btn-pill" data-i18n="heroCta2">Voir toute la Carte</a>
+        </div>
+        <div class="hero-specs">
+          <div class="spec-item">
+            <strong id="spec-1-val">150 da</strong>
+            <span data-i18n="spec1">Omelette dès</span>
+          </div>
+          <div class="spec-item">
+            <strong id="spec-2-val">300 da</strong>
+            <span data-i18n="spec2">Sandwich Frites</span>
+          </div>
+          <div class="spec-item">
+            <strong>9</strong>
+            <span data-i18n="spec3">Suppléments</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tilt-stage">
+        <div class="showcase-card" id="tilt-card">
+          <div class="showcase-media">
+            <img src="assets/hero-sandwich.jpg" alt="Snadech Sandwich Signature" id="hero-photo-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback">
+              <div class="showcase-ar-badge">صنادش</div>
+              <p style="color:var(--text); font-weight:700; margin-top:8px;">Qarmasha Khourafiya</p>
+              <p style="color:var(--muted); font-size:0.78rem; margin-top:6px;">
+                assets/hero-sandwich.jpg
+              </p>
+            </div>
+          </div>
+          <div class="showcase-footer">
+            <div>
+              <span style="font-size:0.75rem; font-weight:700; color:var(--orange);" data-i18n="bestSeller">BEST SELLER</span>
+              <h3 style="font-family:var(--font-display); font-size:1.25rem;" data-i18n="heroCardTitle">Sandwich Mix</h3>
+            </div>
+            <div class="menu-price" id="hero-card-price">500 da</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section id="galerie">
+      <div class="eyebrow" data-i18n="galEyebrow">● En Images // بنّة وقرمشة</div>
+      <h2 class="section-title" data-i18n="galTitle">Nos Créations en Direct</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <div class="gallery-thumb">
+            <img src="assets/images/creation-frommage.jpeg" alt="Cheese Pull Snadech" id="gal-1-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback">
+              <strong style="color:var(--gold);">Cheese Pull</strong>
+              <small style="color:var(--muted); margin-top:4px;">assets/images/creation-frommage.jpeg</small>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h3 data-i18n="gal1Title">Le Cheese Pull Signature</h3>
+            <p data-i18n="gal1Desc">Fromage fondant généreux à chaque quart soulevé.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <div class="gallery-thumb">
+            <img src="assets/images/creattion-poulet.jpg" alt="Sandwich Grillé Snadech" id="gal-2-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback">
+              <strong style="color:var(--gold);">Sandwich Triple Coupe</strong>
+              <small style="color:var(--muted); margin-top:4px;">assets/images/creattion-poulet.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h3 data-i18n="gal2Title">Garniture Généreuse</h3>
+            <p data-i18n="gal2Desc">Poulet, Viande Hachée, Kebda ou Merguez avec frites.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <div class="gallery-thumb">
+            <img src="assets/images/creation-grillade.jpeg" alt="Nos Plats Snadech" id="gal-3-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback">
+              <strong style="color:var(--gold);">Nos Plats Grillés</strong>
+              <small style="color:var(--muted); margin-top:4px;">assets/images/creation-grillade.jpeg</small>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h3 data-i18n="gal3Title">Assiettes 1, 2 & 3 Viandes</h3>
+            <p data-i18n="gal3Desc">Grillades servies avec frites dorées, salade & sauces.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="layers-grid">
+        <div class="layer-card">
+          <span class="num" data-i18n="p1Num">01 / PAIN GRILLÉ SIGNÉ</span>
+          <h3 data-i18n="p1Title">Galette Quadrillée Sésame & Nigelle</h3>
+          <p data-i18n="p1Desc">Pressée sur grill brûlant pour obtenir ce motif quadrillé iconique et une croûte ultra-croustillante.</p>
+        </div>
+        <div class="layer-card">
+          <span class="num" data-i18n="p2Num">02 / LE CHEESE PULL</span>
+          <h3 data-i18n="p2Title">Cœur Fromage Étirable</h3>
+          <p data-i18n="p2Desc">Un mélange fondant généreux sublimé par nos suppléments Gouda ou Camembert.</p>
+        </div>
+        <div class="layer-card">
+          <span class="num" data-i18n="p3Num">03 / GARNITURE & FRITES</span>
+          <h3 data-i18n="p3Title">Viandes Grillées + Frites Dorées</h3>
+          <p data-i18n="p3Desc">Poulet, Kebda, Viande Hachée, Merguez ou Mix — avec frites chaudes à l'intérieur.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Configurator -->
+    <section id="configurator">
+      <div class="eyebrow" data-i18n="cfgEyebrow">● Sur-Mesure Snadech</div>
+      <h2 class="section-title" data-i18n="cfgTitle">Composez Votre Sandwich</h2>
+
+      <div class="config-layout">
+        <div class="config-card">
+          <div class="config-header">
+            <div>
+              <h3 style="font-family:var(--font-display); font-size:1.4rem;" data-i18n="cfgSub">Votre Base & Suppléments</h3>
+              <span style="font-size:0.86rem; color:var(--muted);" id="selected-base-label">Sandwich Poulet</span>
+            </div>
+            <div class="price-tag" id="config-price">300 da</div>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span data-i18n="lblBase">Base Sandwich</span>
+              <span data-i18n="lblBaseNote">Avec Frites ou Omelette</span>
+            </div>
+            <div class="base-grid" id="base-grid"></div>
+          </div>
+
+          <div class="control-group" style="margin-bottom:0;">
+            <div class="control-label">
+              <span data-i18n="lblSupp">Suppléments</span>
+              <span id="supp-count-label">0</span>
+            </div>
+            <div class="supplements-grid" id="supplements-grid"></div>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <div class="eyebrow" data-i18n="sumEyebrow">● Récapitulatif Live</div>
+          <h3 id="preview-title" style="font-family:var(--font-display); font-size:1.55rem;">Sandwich Poulet</h3>
+          <p style="color:var(--muted); font-size:0.9rem; margin-top:6px;" data-i18n="sumDesc">
+            Pain rond grillé aux graines, frites dorées & fromage fondant.
+          </p>
+
+          <div class="summary-list" id="preview-supps"></div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; padding-top:16px; border-top:1px solid var(--border); margin-bottom:18px;">
+            <span style="color:var(--muted); font-weight:600;" data-i18n="sumTotal">Total Sandwich</span>
+            <strong id="preview-price" style="font-family:var(--font-display); font-size:1.7rem; color:var(--gold);">300 da</strong>
+          </div>
+
+          <button class="btn-pill btn-primary" id="add-custom-btn" style="width:100%; justify-content:center; padding:14px;" data-i18n="addCustomBtn">
+            Ajouter au Panier
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Snadech Menu -->
+    <section id="menu">
+      <div class="eyebrow" data-i18n="menuEyebrow">● La Carte Complète Snadech</div>
+      <h2 class="section-title" data-i18n="menuTitle">Nos Spécialités</h2>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-cat="frites" data-i18n="tabFrites">Sandwich avec Frites</button>
+        <button class="tab-btn" data-cat="omelette" data-i18n="tabOmelette">Sandwich Omelette</button>
+        <button class="tab-btn" data-cat="plats" data-i18n="tabPlats">Nos Plats</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid"></div>
+    </section>
+
+    <section id="contact">
+      <div class="eyebrow" data-i18n="contactEyebrow">● Adresse</div>
+      <h2 class="section-title" data-i18n="contactTitle">Nous trouver</h2>
+      <p class="map-location" data-i18n="contactAddress">Numéro C2G, Zone Nord, cité 274 logements, rez-de-chaussée, bloc/aile, Sidi Bel Abbès 22000, Algérie</p>
+      <p class="contact-phone">
+        <span data-i18n="contactPhoneLabel">Téléphone / WhatsApp</span>
+        <a href="tel:+213541641102" dir="ltr">+213 541 641 102</a>
+      </p>
+      <div class="map-card">
+        <iframe
+          title="Snadech sur Google Maps"
+          src="https://www.google.com/maps?q=696C%2B86%20Sidi%20bel%20Abb%C3%A8s%2C%20Algeria&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <a
+        class="map-directions"
+        href="https://www.google.com/maps/search/?api=1&amp;query=696C%2B86%20Sidi%20bel%20Abb%C3%A8s%2C%20Algeria"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="contactDirections">Ouvrir dans Google Maps</a>
+    </section>
+  </main>
+
+  <footer>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <img src="assets/logo-borderless.png" alt="Snadech" style="height:36px;" onerror="this.style.display='none';" />
+      <strong style="font-family:var(--font-display); color:#fff; font-size:1.1rem;">SNADECH</strong>
+      <span style="font-family:var(--font-ar); color:var(--gold); font-weight:700;">صنادش</span>
+    </div>
+    <div data-i18n="footerTag">Des sandwichs savoureux avec une croustillance unique !</div>
+    <a class="footer-contact" href="https://wa.me/213541641102" target="_blank" rel="noopener noreferrer" data-i18n="footerRight">@snadech • Commande directe via WhatsApp</a>
+  </footer>
+
+  <!-- Cart Drawer with WhatsApp Checkout -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="drawer-head">
+      <h2 data-i18n="drawerTitle">Votre Commande</h2>
+      <button class="btn-pill" id="close-cart-btn" style="padding:6px 12px;">✕</button>
+    </div>
+
+    <div class="drawer-items" id="cart-items"></div>
+
+    <div class="wa-form">
+      <div class="wa-row">
+        <input type="text" class="wa-input" id="cust-name" placeholder="Votre Nom" />
+        <input type="tel" class="wa-input" id="cust-phone" placeholder="Téléphone (05/06/07...)" />
+      </div>
+      <div class="wa-row">
+        <select class="wa-input" id="cust-mode"></select>
+        <input type="text" class="wa-input" id="cust-address" placeholder="Quartier / Adresse" />
+      </div>
+    </div>
+
+    <div>
+      <div class="total-row">
+        <span data-i18n="drawerTotal">Total</span>
+        <span id="cart-total" style="color:var(--gold); font-family:var(--font-display);">0 da</span>
+      </div>
+      <button class="btn-pill btn-whatsapp" id="whatsapp-order-btn" style="width:100%; justify-content:center; padding:14px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.281 1.672 2.078 1.156 1.031 2.125 1.359 2.438 1.516.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+        <span data-i18n="waBtn">Commander sur WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
