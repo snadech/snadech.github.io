@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17130f" />
+    <meta name="description" content="Le deuxième menu Snadech animé pour écran TV." />
+    <title>SNADECH — Menu TV 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./tv.css" />
+    <script src="./tv.js" defer></script>
+  </head>
+  <body>
+    <main class="tv-screen" aria-label="Menu Snadech TV 2">
+      <div class="ambient" id="ambient" aria-hidden="true"></div>
+      <div class="screen-shade" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <div class="brand">
+          <img src="../../1/assets/logo-borderless.png" alt="" />
+          <div>
+            <strong>SNADECH</strong>
+            <span>صنادش · SIDI BEL ABBÈS</span>
+          </div>
+        </div>
+        <div class="topbar-title">
+          <span>FRAIS · GRILLÉ · GÉNÉREUX</span>
+          <strong>MENU TV <i>02</i></strong>
+        </div>
+        <div class="live-indicator"><span></span> LA CARTE EN DIRECT</div>
+      </header>
+
+      <section class="menu-stage" aria-label="Menu en colonnes">
+        <article class="wall-menu" id="wall-menu">
+          <div class="wall-heading">
+            <div>
+              <p class="eyebrow">● SNADECH · LE GOÛT DU GRILL</p>
+              <h1 id="menu-title">Nos Sandwichs</h1>
+            </div>
+            <div class="menu-number"><span id="category-name">SANDWICHS</span><strong id="category-number">01 / 02</strong></div>
+          </div>
+          <div class="menu-columns" id="menu-columns"></div>
+          <footer class="wall-footer">
+            <span class="arabic-line" lang="ar" dir="rtl">بنّة خرافية وقرمشة خيالية</span>
+            <span class="footer-order">COMMANDES &amp; WHATSAPP <strong dir="ltr">+213 541 64 11 02</strong></span>
+            <span class="footer-city">SIDI BEL ABBÈS · ALGÉRIE</span>
+          </footer>
+          <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
