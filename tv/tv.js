@@ -1,6 +1,6 @@
 (() => {
-  const sandwichImage = (name) => `../../1/assets/images/${name}`;
-  const omeletteImage = (name) => `../../1/assets/misc/${name}`;
+  const sandwichImage = (name) => `../assets/images/${name}`;
+  const omeletteImage = (name) => `../assets/misc/${name}`;
   const menuCategories = [
     {
       title: "Nos Sandwichs",
