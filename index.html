@@ -1,17 +1,37 @@
 <!doctype html>
-<html lang="fr" dir="ltr">
+<html lang="fr" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SNADECH صنادش — Sandwichs Grillés &amp; Fast Food</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/aistudio/logo-borderless_25ae3413.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/assets/aistudio/logo-borderless_25ae3413.png"
+    />
+    <meta name="theme-color" content="#0C0B0A" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('snadech_theme_v1');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+          else document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
     <meta
       name="description"
       content="Sandwichs grillés au poulet, kebda, merguez ou mix, omelettes et plats. Composez votre sandwich Snadech et commandez directement via WhatsApp."
     />
-    <link rel="canonical" href="https://snadech.github.io//" />
+    <link rel="canonical" href="https://renilo.de/snadech2/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Snadech" />
-    <meta property="og:url" content="https://snadech.github.io//" />
+    <meta property="og:url" content="https://renilo.de/snadech2/" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:locale:alternate" content="ar_DZ" />
     <meta property="og:title" content="SNADECH صنادش — Sandwichs Grillés &amp; Fast Food" />
@@ -21,11 +41,11 @@
     />
     <meta
       property="og:image"
-      content="https://snadech.github.io//assets/aistudio/banner4_7ef41216.jpeg"
+      content="https://renilo.de/snadech2/assets/aistudio/banner4_7ef41216.jpeg"
     />
     <meta
       property="og:image:secure_url"
-      content="https://snadech.github.io//assets/aistudio/banner4_7ef41216.jpeg"
+      content="https://renilo.de/snadech2/assets/aistudio/banner4_7ef41216.jpeg"
     />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1280" />
@@ -39,7 +59,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://snadech.github.io//assets/aistudio/banner4_7ef41216.jpeg"
+      content="https://renilo.de/snadech2/assets/aistudio/banner4_7ef41216.jpeg"
     />
     <meta name="twitter:image:alt" content="Logo Snadech sur fond rouge" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,12 +68,10 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Cairo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CJs2JTcN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-5y4MUq5Q.css">
-    <link rel="stylesheet" href="./theme.css">
+    <script type="module" crossorigin src="/assets/index-BT4YtCS8.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DUj5vAA1.css">
   </head>
-  <body class="bg-[#0C0B0A] text-[#FAF5EE] antialiased selection:bg-[#F5A623]/30 selection:text-[#FAF5EE]">
+  <body class="bg-[#FAF8F5] text-[#141210] antialiased selection:bg-[#F5A623]/30 selection:text-[#141210] dark:bg-[#0C0B0A] dark:text-[#FAF5EE] dark:selection:text-[#FAF5EE]">
     <div id="root"></div>
-    <script src="./theme.js" defer></script>
   </body>
 </html>

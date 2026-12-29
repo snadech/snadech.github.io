@@ -1,1 +1,0 @@
-# snadech.github.io
